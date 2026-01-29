@@ -1,0 +1,9 @@
+{
+  "greeting": {
+    "hi": "Hallöchen zusammen",
+    "was geht": "was geht?"
+  },
+  "status": {
+    "language": "Deutsch"
+  }
+}
